@@ -32,7 +32,7 @@ const Skills: React.FC = () => {
           </h2>
           <p className="text-[#767676] max-w-3xl text-lg mb-6">
             Un profil equilibre combinant maitrise technique approfondie et leadership strategique, 
-            forge sur 11 ans d'experience en pilotage de projets complexes et transformation digitale.
+            forge sur plus de 7 ans d'experience en pilotage de projets complexes et transformation digitale.
           </p>
           <div className="flex items-center gap-6 flex-wrap">
             <div className="flex items-center gap-2">
@@ -78,31 +78,31 @@ const Skills: React.FC = () => {
         </div>
 
         {/* Enhanced Highlight Banner */}
-        <div className="mt-16 bg-gradient-to-br from-airbnb-rose to-red-500 p-8 rounded-3xl airbnb-shadow">
+        <div className="mt-16 p-8 rounded-3xl airbnb-shadow" style={{ background: 'linear-gradient(135deg, #FF385C, #dc2626)' }}>
           <div className="max-w-4xl mx-auto">
             <div className="flex flex-col md:flex-row items-center justify-between gap-8">
               <div className="flex-1 text-white">
                 <h4 className="text-2xl font-bold mb-3">Pret pour la Direction Technique ou Programme ?</h4>
                 <p className="text-white/90 leading-relaxed">
-                  Profil unique combinant 11 ans d'experience terrain, certifications internationales (PMP, AWS), 
-                  et expertise equilibree 50% technique / 50% management. Capable de piloter des transformations 
+                  Profil unique combinant plus de 7 ans d'experience terrain, certifications internationales (PMP, AWS),
+                  et expertise equilibree 50% technique / 50% management. Capable de piloter des transformations
                   digitales complexes avec vision strategique et excellence operationnelle.
                 </p>
               </div>
               <div className="flex space-x-6">
                 <div className="text-center">
-                  <p className="text-3xl font-black text-white">15+</p>
-                  <p className="text-xs font-bold text-white/80 uppercase">Projets Portfolio</p>
+                  <p className="text-3xl font-black text-white">{'>'}1M€</p>
+                  <p className="text-xs font-bold text-white/80 uppercase">Budget Annuel</p>
                 </div>
                 <div className="w-px h-12 bg-white/30"></div>
                 <div className="text-center">
-                  <p className="text-3xl font-black text-white">5M+</p>
-                  <p className="text-xs font-bold text-white/80 uppercase">Budget P&L</p>
+                  <p className="text-3xl font-black text-white">-17%</p>
+                  <p className="text-xs font-bold text-white/80 uppercase">Reduction Opex</p>
                 </div>
                 <div className="w-px h-12 bg-white/30"></div>
                 <div className="text-center">
-                  <p className="text-3xl font-black text-white">250%</p>
-                  <p className="text-xs font-bold text-white/80 uppercase">ROI Moyen</p>
+                  <p className="text-3xl font-black text-white">300+</p>
+                  <p className="text-xs font-bold text-white/80 uppercase">Indicateurs</p>
                 </div>
               </div>
             </div>
@@ -130,7 +130,7 @@ const Skills: React.FC = () => {
       {selectedCategory && (
         <div className="fixed inset-0 z-[100] flex items-center justify-center p-4 bg-black/50 backdrop-blur-sm transition-opacity">
           <div className="bg-white w-full max-w-2xl rounded-3xl overflow-hidden shadow-2xl animate-in fade-in zoom-in duration-300">
-            <div className="bg-gradient-to-r from-airbnb-rose to-red-500 p-8 text-white relative">
+            <div className="bg-airbnb-rose p-8 text-white relative">
               <button 
                 onClick={closeModal}
                 className="absolute top-6 right-6 p-2 hover:bg-white/20 rounded-full transition-colors"
