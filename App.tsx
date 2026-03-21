@@ -52,7 +52,7 @@ const App: React.FC = () => {
       <footer className="py-12 px-6 border-t border-gray-100 bg-[#F7F7F7]">
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center space-y-6 md:space-y-0 text-sm text-[#767676]">
           <div className="flex items-center space-x-4">
-            <span className="font-semibold text-black">© 2024 Christian NDZUNE</span>
+            <span className="font-semibold text-black">© 2026 Christian NDZUNE TANKEU</span>
             <span>•</span>
             <a href="#" className="hover:underline">Mentions légales</a>
             <span>•</span>
@@ -60,8 +60,8 @@ const App: React.FC = () => {
           </div>
           
           <div className="flex items-center space-x-6">
-            <a href="#" className="hover:text-black font-medium transition-colors">LinkedIn</a>
-            <a href="#" className="hover:text-black font-medium transition-colors">GitHub</a>
+            <a href="https://www.linkedin.com/in/christian-tankeu" target="_blank" rel="noopener noreferrer" className="hover:text-black font-medium transition-colors">LinkedIn</a>
+            <a href="https://github.com/christianabakar" target="_blank" rel="noopener noreferrer" className="hover:text-black font-medium transition-colors">GitHub</a>
             <a href="#" className="hover:text-black font-medium transition-colors">Twitter</a>
             <div className="flex items-center space-x-1 cursor-pointer hover:text-black transition-colors">
               <span className="font-bold">FR</span>

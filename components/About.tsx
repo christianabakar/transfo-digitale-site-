@@ -15,7 +15,7 @@ const About: React.FC = () => {
               <h2 className="text-3xl md:text-4xl font-bold text-black mb-6 tracking-tight">Expertise & Parcours</h2>
               <div className="prose prose-lg text-[#484848] max-w-none mb-10">
                 <p>
-                  Avec <strong>11 ans d'expérience</strong> dans le secteur des technologies et des télécommunications, j'ai développé une double expertise : une maîtrise technique de la <strong>Data & IA</strong> et une capacité confirmée à piloter des <strong>projets d'envergure internationale</strong>.
+                  Avec <strong>plus de 11 ans d'expérience</strong> dont <strong>7+ ans en gestion de projets</strong> stratégiques ({'>'}1M€), j'ai développé une double expertise managériale et technique en <strong>Big Data, IA et Cloud (AWS)</strong>, dédiée à la création de valeur et à l'optimisation de la <strong>performance opérationnelle</strong> (réduction des Opex de 17%).
                 </p>
               </div>
 
@@ -70,10 +70,27 @@ const About: React.FC = () => {
                 <GraduationCap className="airbnb-rose" size={28} />
                 <h3 className="text-xl font-bold text-black">Formation</h3>
               </div>
-              <div className="relative">
-                <p className="text-lg font-bold text-black leading-snug">Master Data Science & AI (MDSIA)</p>
-                <p className="text-[#767676] font-medium mt-1">ESMT - École Supérieure Multinationale des Télécommunications</p>
-                <div className="mt-4 inline-block px-3 py-1 bg-gray-100 rounded-lg text-xs font-bold text-[#484848]">Diplômé</div>
+              <div className="space-y-5">
+                <div className="relative">
+                  <p className="text-base font-bold text-black leading-snug">Master Management des solutions Data & Digitales</p>
+                  <p className="text-[#767676] font-medium mt-1 text-sm">3IL France</p>
+                  <div className="mt-2 inline-block px-3 py-1 bg-airbnb-rose/10 rounded-lg text-xs font-bold text-airbnb-rose">En cours 2024 – 2026</div>
+                </div>
+                <div className="relative">
+                  <p className="text-base font-bold text-black leading-snug">Master Data Science et Intelligence Artificielle</p>
+                  <p className="text-[#767676] font-medium mt-1 text-sm">ESMT - École Supérieure Multinationale de Télécom</p>
+                  <div className="mt-2 inline-block px-3 py-1 bg-airbnb-rose/10 rounded-lg text-xs font-bold text-airbnb-rose">En cours 2024 – 2026</div>
+                </div>
+                <div className="relative">
+                  <p className="text-base font-bold text-black leading-snug">Spécialisation Stratégie d'affaires</p>
+                  <p className="text-[#767676] font-medium mt-1 text-sm">University of Virginia</p>
+                  <div className="mt-2 inline-block px-3 py-1 bg-gray-100 rounded-lg text-xs font-bold text-[#484848]">Nov. 2021 – Mars 2022</div>
+                </div>
+                <div className="relative">
+                  <p className="text-base font-bold text-black leading-snug">Réseaux et Télécommunications</p>
+                  <p className="text-[#767676] font-medium mt-1 text-sm">Institut Universitaire de Technologie</p>
+                  <div className="mt-2 inline-block px-3 py-1 bg-gray-100 rounded-lg text-xs font-bold text-[#484848]">2014 – Mars 2015</div>
+                </div>
               </div>
             </div>
 
@@ -90,7 +107,7 @@ const About: React.FC = () => {
                       <ShieldCheck className="text-[#00A699]" size={18} />
                       <span className="font-bold text-sm text-[#484848]">{cert.name}</span>
                     </div>
-                    <span className="text-[10px] font-bold text-[#767676] uppercase px-2 py-0.5 bg-gray-100 rounded-md">Vérifié</span>
+                    <span className="text-[10px] font-bold text-[#767676] uppercase px-2 py-0.5 bg-gray-100 rounded-md">{cert.year || 'Vérifié'}</span>
                   </div>
                 ))}
               </div>

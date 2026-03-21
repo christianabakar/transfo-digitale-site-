@@ -40,7 +40,7 @@ const Hero: React.FC = () => {
         <div className="space-y-8">
           <div className="inline-flex items-center space-x-2 bg-gray-100 px-4 py-2 rounded-full text-sm font-medium text-[#767676]">
             <Briefcase size={16} className="airbnb-rose" />
-            <span>Chef de Projet Senior - Transformation digitale - Data & AI</span>
+            <span>Senior Project Manager | Digital Transformation (Data & IA)</span>
           </div>
           
           <h1 className="text-5xl md:text-6xl font-bold tracking-tight text-black leading-tight">
@@ -49,7 +49,7 @@ const Hero: React.FC = () => {
           </h1>
           
           <p className="text-lg md:text-xl text-[#767676] max-w-xl leading-relaxed">
-            Expert avec <span className="font-semibold text-black">+ 07 ans d'expérience</span> en pilotage de projets technologiques complexes. Actuellement chez <span className="font-semibold text-black">Orange Côte d'Ivoire</span>, je transforme vos idées en valeur business mesurable.
+            Plus de <span className="font-semibold text-black">11 ans d'expérience</span> dont <span className="font-semibold text-black">7+ ans en gestion de projets</span> stratégiques ({'>'}1M€). Double expertise managériale et technique en <span className="font-semibold text-black">Big Data, IA et Cloud (AWS)</span>, dédiée à la création de valeur et à l'optimisation de la performance opérationnelle.
           </p>
 
           <div className="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
@@ -96,7 +96,7 @@ const Hero: React.FC = () => {
           {/* Floating Stats */}
           <div className="absolute top-0 right-0 z-20 bg-white p-4 rounded-2xl shadow-xl border border-gray-50 card-hover hidden md:block">
             <p className="text-xs text-[#767676] font-medium uppercase tracking-wider">Expertise</p>
-            <p className="text-xl font-bold text-black">11 Ans Exp.</p>
+            <p className="text-xl font-bold text-black">11+ Ans Exp.</p>
           </div>
           
           <div className="absolute bottom-10 -left-4 z-20 bg-white p-5 rounded-2xl shadow-xl border border-gray-100 card-hover hidden md:block">
