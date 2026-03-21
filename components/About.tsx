@@ -15,7 +15,7 @@ const About: React.FC = () => {
               <h2 className="text-3xl md:text-4xl font-bold text-black mb-6 tracking-tight">Expertise & Parcours</h2>
               <div className="prose prose-lg text-[#484848] max-w-none mb-10">
                 <p>
-                  Avec <strong>plus de 7 ans d'expérience</strong> dans le pilotage de portefeuilles de projets stratégiques ({'>'}1M€), j'ai développé une double expertise managériale et technique en <strong>Big Data, IA et Cloud (AWS)</strong>, dédiée à la création de valeur et à l'optimisation de la <strong>performance opérationnelle</strong> (réduction des Opex de 17%).
+                  Avec <strong>plus de 11 ans d'expérience</strong> dont <strong>7+ ans en gestion de projets</strong> stratégiques ({'>'}1M€), j'ai développé une double expertise managériale et technique en <strong>Big Data, IA et Cloud (AWS)</strong>, dédiée à la création de valeur et à l'optimisation de la <strong>performance opérationnelle</strong> (réduction des Opex de 17%).
                 </p>
               </div>
 

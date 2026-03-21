@@ -32,7 +32,7 @@ const Skills: React.FC = () => {
           </h2>
           <p className="text-[#767676] max-w-3xl text-lg mb-6">
             Un profil equilibre combinant maitrise technique approfondie et leadership strategique, 
-            forge sur plus de 7 ans d'experience en pilotage de projets complexes et transformation digitale.
+            forge sur plus de 11 ans d'experience dont 7+ ans en pilotage de projets complexes et transformation digitale.
           </p>
           <div className="flex items-center gap-6 flex-wrap">
             <div className="flex items-center gap-2">
@@ -84,7 +84,7 @@ const Skills: React.FC = () => {
               <div className="flex-1 text-white">
                 <h4 className="text-2xl font-bold mb-3">Pret pour la Direction Technique ou Programme ?</h4>
                 <p className="text-white/90 leading-relaxed">
-                  Profil unique combinant plus de 7 ans d'experience terrain, certifications internationales (PMP, AWS),
+                  Profil unique combinant plus de 11 ans d'experience dont 7+ ans en gestion de projets, certifications internationales (PMP, AWS),
                   et expertise equilibree 50% technique / 50% management. Capable de piloter des transformations
                   digitales complexes avec vision strategique et excellence operationnelle.
                 </p>

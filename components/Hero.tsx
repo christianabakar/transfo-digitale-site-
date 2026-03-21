@@ -49,7 +49,7 @@ const Hero: React.FC = () => {
           </h1>
           
           <p className="text-lg md:text-xl text-[#767676] max-w-xl leading-relaxed">
-            Leader de la transformation digitale avec <span className="font-semibold text-black">plus de 7 ans d'expérience</span> dans le pilotage de portefeuilles de projets stratégiques ({'>'}1M€). Double expertise managériale et technique en <span className="font-semibold text-black">Big Data, IA et Cloud (AWS)</span>, dédiée à la création de valeur et à l'optimisation de la performance opérationnelle.
+            Plus de <span className="font-semibold text-black">11 ans d'expérience</span> dont <span className="font-semibold text-black">7+ ans en gestion de projets</span> stratégiques ({'>'}1M€). Double expertise managériale et technique en <span className="font-semibold text-black">Big Data, IA et Cloud (AWS)</span>, dédiée à la création de valeur et à l'optimisation de la performance opérationnelle.
           </p>
 
           <div className="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
@@ -96,7 +96,7 @@ const Hero: React.FC = () => {
           {/* Floating Stats */}
           <div className="absolute top-0 right-0 z-20 bg-white p-4 rounded-2xl shadow-xl border border-gray-50 card-hover hidden md:block">
             <p className="text-xs text-[#767676] font-medium uppercase tracking-wider">Expertise</p>
-            <p className="text-xl font-bold text-black">7+ Ans Exp.</p>
+            <p className="text-xl font-bold text-black">11+ Ans Exp.</p>
           </div>
           
           <div className="absolute bottom-10 -left-4 z-20 bg-white p-5 rounded-2xl shadow-xl border border-gray-100 card-hover hidden md:block">

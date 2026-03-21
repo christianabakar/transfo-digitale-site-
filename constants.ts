@@ -75,7 +75,7 @@ export const PROJECTS: Project[] = [
     title: "Architecture Datamesh Enterprise",
     description: "Deploiement architecture moderne avec Starburst/Trino et Iceberg. Gouvernance data pour conformite RGPD.",
     tags: ["Architecture", "Trino", "Gouvernance"],
-    imageUrl: "https://images.unsplash.com/photo-1558494949-ef010cbdcc51?auto=format&fit=crop&q=80&w=800"
+    imageUrl: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&q=80&w=800"
   },
   {
     id: 4,
