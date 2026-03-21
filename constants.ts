@@ -11,31 +11,45 @@ export interface Experience {
 
 export const EXPERIENCES: Experience[] = [
   {
-    role: "Chef de Projet IT Senior - Data & IA",
+    role: "Chef de projet Big Data & IA - Pilotage de projets strategique",
     company: "Orange Cote d'Ivoire",
-    period: "Depuis Novembre 2022",
+    period: "Nov. 2022 - Present",
     location: "Abidjan, CI",
-    description: "Pilotage strategique du portefeuille Data & IA avec responsabilite P&L sur 5M+ FCFA. Leadership de la transformation data-driven de l'entreprise.",
+    description: "Pilotage strategique et financier d'un portefeuille de projets Data & IA d'une valeur annuelle superieure a 1M€, reporting direct au comite strategique.",
     achievements: [
-      "Gestion portefeuille de 15+ projets Data & IA simultanes",
-      "Pilotage temps reel de +180 000 points de vente",
-      "Deploiement architecture Datamesh + Data Virtualisation",
-      "Migration ETL SAPHIR : 0 interruption, +50% performance",
-      "Systeme ML/LLM analyse rentabilite FTTH/4G pour CODIR",
-      "ROI moyen de 250% sur projets IA livres"
+      "Leadership & management : Direction d'equipes pluridisciplinaires de 10 a 20 experts en mode Agile (Scrum, Kanban, FDD, TDD)",
+      "Creation de valeur & ROI : Projet de maintenance predictive reduisant les Opex de 17% et augmentant de 40% la detection proactive des pannes critiques",
+      "Excellence Operationnelle : Livraison de +10 Dashboards Power BI & web, reduction de 30% des delais de reporting",
+      "Gouvernance & Methodologie : Definition et pilotage de la roadmap Data, reporting de performance avance (Burndown, Velocity, SPI, CPI)",
+      "Livraison de plus de 300 indicateurs aux equipes internes et partenaires",
+      "Pilotage temps reel de l'activite commerciale et monitoring des ventes sur plusieurs univers"
     ]
   },
   {
-    role: "Chef de Projet RAN QOS & Manager",
-    company: "Telinno Consulting",
-    period: "2018 - 2022",
-    location: "Cote d'Ivoire & Senegal",
-    description: "Management d'equipes multiculturelles avec gestion budgets multi-millions. Projets d'optimisation radio pour MTN, Orange Senegal.",
+    role: "Chef de projet Telecom - Optimisation de la performance des sites RAN",
+    company: "Telinno Consulting Limited",
+    period: "Juil. 2019 - Oct. 2022",
+    location: "Abidjan, Dakar, Bissau",
+    description: "Pilotage de missions de conseil strategique pour des operateurs majeurs (MTN, Orange) dans un contexte international (Cote d'Ivoire, Senegal).",
     achievements: [
-      "Optimisation radio de +350 sites MTN Cote d'Ivoire",
-      "Ajout cellules sur +300 sites Orange Senegal",
-      "Gestion budgetaire P&L de 3M euros+ par an",
-      "Management equipes distribuees internationales"
+      "Gestion Financiere & Performance : Suivi budgetaire d'un portefeuille de projets de plus de 400k€ annuels (QCD)",
+      "Pilotage de Projets d'Envergure : Campagnes sur +350 sites (MTN) et ajout de capacite sur 300 sites (Orange)",
+      "Leadership & Relation Client : Encadrement d'equipes techniques (jusqu'a 10 personnes)",
+      "Realisation de POC d'optimisation reseau pour Expresso et Free Senegal",
+      "Production de reporting regulier avec tableaux de bord d'indicateurs QoS et recommandations d'optimisation"
+    ]
+  },
+  {
+    role: "Coordinateur projet - Optimisation reseau",
+    company: "Telinno Consulting Limited",
+    period: "Aout 2017 - Juin 2019",
+    location: "Bissau, Guinee-Bissau",
+    description: "Coordination operationnelle du projet strategique de modernisation de reseau pour Orange en Guinee-Bissau, couvrant 7 regions du pays.",
+    achievements: [
+      "Excellence Operationnelle : Pilotage de plus de 30 techniciens terrain, livraison de 100% des rapports dans les delais",
+      "Amelioration Continue & Qualite : Amelioration de 20% de la qualite des livrables",
+      "Gestion des Parties Prenantes : Interface entre Orange, Nokia, sous-traitants et equipes internes",
+      "Planification et coordination des activites terrain dans les 7 regions de la Guinee-Bissau"
     ]
   }
 ];
@@ -44,16 +58,16 @@ export const PROJECTS: Project[] = [
   {
     id: 1,
     title: "Programme Transformation Data & IA",
-    description: "Pilotage portefeuille strategique de 15+ projets Data/IA. Roadmap 3 ans avec alignement CODIR et gestion budget 5M+ FCFA.",
-    tags: ["Portfolio Management", "Strategie Data", "P&L"],
+    description: "Pilotage strategique et financier d'un portefeuille de projets Data & IA d'une valeur annuelle superieure a 1M€, reporting direct au comite strategique.",
+    tags: ["Portfolio Management", "Strategie Data", "P&L", ">1M€"],
     imageUrl: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=800",
     isFeatured: true
   },
   {
     id: 2,
-    title: "PredictIQ - IA Predictive",
-    description: "Reduction de 40% des ruptures de stock grace a des modeles ML (XGBoost). ROI de 2M FCFA/trimestre.",
-    tags: ["IA", "Machine Learning", "Python"],
+    title: "Maintenance Predictive & IA",
+    description: "Optimisation des couts de maintenance via la maintenance predictive et inspection d'image assistee par l'IA. Reduction de 17% des Opex et +40% de detection proactive des pannes.",
+    tags: ["IA", "Machine Learning", "Maintenance Predictive"],
     imageUrl: "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&q=80&w=800"
   },
   {
@@ -79,9 +93,9 @@ export const PROJECTS: Project[] = [
   },
   {
     id: 6,
-    title: "Pilotage Business Performance",
-    description: "Solution temps reel pour 180 000+ points de vente. Dashboards executifs CODIR avec KPIs strategiques.",
-    tags: ["Real-time BI", "Executive Dashboard"],
+    title: "Produit Data & Pilotage Metier",
+    description: "Outils temps reel de Business Performance pour les directions metier. +300 indicateurs livres, reduction de 30% des delais de reporting strategique.",
+    tags: ["Real-time BI", "Power BI", "Executive Dashboard"],
     imageUrl: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=800"
   }
 ];
@@ -224,9 +238,9 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
 ];
 
 export const CERTIFICATIONS: Certification[] = [
-  { name: "PMP (Project Management Professional)", issuer: "PMI" },
-  { name: "PMI-ACP (Agile Certified Practitioner)", issuer: "PMI" },
-  { name: "PSM (Professional Scrum Master)", issuer: "Scrum.org" },
-  { name: "AWS Solutions Architect Associate", issuer: "Amazon" },
-  { name: "AWS Cloud Practitioner", issuer: "Amazon" }
+  { name: "PMP (Project Management Professional)", issuer: "PMI", year: "Avr. 2021" },
+  { name: "PSM (Professional Scrum Master)", issuer: "Scrum.org", year: "Dec. 2021" },
+  { name: "PMI-ACP (Agile Certified Practitioner)", issuer: "PMI", year: "Jan. 2022" },
+  { name: "AWS Certified Solution Architect Associate", issuer: "Amazon", year: "Jan. 2023" },
+  { name: "AWS Cloud Certified Cloud Practitioner", issuer: "Amazon", year: "Fev. 2023" }
 ];
