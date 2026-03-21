@@ -61,7 +61,7 @@ const App: React.FC = () => {
           
           <div className="flex items-center space-x-6">
             <a href="https://www.linkedin.com/in/christian-tankeu" target="_blank" rel="noopener noreferrer" className="hover:text-black font-medium transition-colors">LinkedIn</a>
-            <a href="#" className="hover:text-black font-medium transition-colors">GitHub</a>
+            <a href="https://github.com/christianabakar" target="_blank" rel="noopener noreferrer" className="hover:text-black font-medium transition-colors">GitHub</a>
             <a href="#" className="hover:text-black font-medium transition-colors">Twitter</a>
             <div className="flex items-center space-x-1 cursor-pointer hover:text-black transition-colors">
               <span className="font-bold">FR</span>
